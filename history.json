@@ -1,0 +1,214 @@
+[
+  {
+    "type": "News Claim",
+    "text": "Ronaldo died",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "nbcconnecticut.com",
+      "reddit.com",
+      "wikipedia.org",
+      "Wikipedia",
+      "newsweek.com",
+      "hola.com",
+      "facebook.com",
+      "dailymail.co.uk",
+      "usatoday.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Ronaldo has died",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "cnn.com",
+      "nbcconnecticut.com",
+      "wikipedia.org",
+      "kerusso.com",
+      "newsweek.com",
+      "bbc.com",
+      "facebook.com",
+      "youtube.com",
+      "Wikipedia",
+      "aljazeera.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Mamata has died",
+    "result": "Uncertain \u26a0",
+    "confidence": "0%",
+    "sources": [
+      "economictimes.com",
+      "indianexpress.com",
+      "indiatimes.com",
+      "x.com",
+      "youtube.com",
+      "hindustantimes.com",
+      "Wikipedia",
+      "ndtv.com",
+      "wikipedia.org",
+      "tribuneindia.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Donald trump is the president of USA",
+    "result": "Uncertain \u26a0",
+    "confidence": "0%",
+    "sources": [
+      "trumplibrary.gov",
+      "pbs.org",
+      "archives.gov",
+      "theguardian.com",
+      "whitehouse.gov",
+      "wikipedia.org",
+      "reuters.com",
+      "bbc.com",
+      "Wikipedia"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Global warming will destroy the world one day",
+    "result": "Fact: TRUE \u2705",
+    "confidence": "100.0%",
+    "sources": [
+      "reddit.com",
+      "mit.edu",
+      "forbes.com",
+      "agweb.com",
+      "medium.com",
+      "go.com",
+      "nasa.gov",
+      "cowboystatedaily.com",
+      "Wikipedia"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Mahatma gandhi is dead",
+    "result": "Uncertain \u26a0",
+    "confidence": "0%",
+    "sources": [
+      "indiatimes.com",
+      "britannica.com",
+      "researchgate.net",
+      "wikipedia.org",
+      "historytoday.com",
+      "thehindu.com",
+      "tribune.com.pk",
+      "Wikipedia"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Ronaldo died",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "dailymail.co.uk",
+      "hola.com",
+      "facebook.com",
+      "usatoday.com",
+      "Wikipedia",
+      "tiktok.com",
+      "newsweek.com",
+      "reddit.com",
+      "wikipedia.org",
+      "nbcconnecticut.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "mamata has not died yet.",
+    "result": "Uncertain \u26a0",
+    "confidence": "0%",
+    "sources": [
+      "reddit.com",
+      "wikipedia.org",
+      "nypost.com",
+      "usatoday.com",
+      "wusa9.com",
+      "cbsnews.com",
+      "Wikipedia",
+      "facebook.com",
+      "newsweek.com",
+      "youtube.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "ronaldo is dead",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "wikipedia.org",
+      "eonline.com",
+      "facebook.com",
+      "aljazeera.com",
+      "tribune.com.pk",
+      "ew.com",
+      "tmz.com",
+      "tiktok.com",
+      "Wikipedia",
+      "reddit.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Messi died",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "mlssoccer.com",
+      "scmp.com",
+      "wikipedia.org",
+      "msn.com",
+      "beinsports.com",
+      "facebook.com",
+      "Wikipedia",
+      "latimes.com",
+      "liverpool.com",
+      "youtube.com"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "Donald trump died",
+    "result": "Fact: FALSE \u274c",
+    "confidence": "100.0%",
+    "sources": [
+      "newsweek.com",
+      "cnn.com",
+      "wikipedia.org",
+      "theguardian.com",
+      "forbes.com",
+      "nj.com",
+      "rollingstone.com",
+      "vanityfair.com",
+      "airmail.news",
+      "aljazeera.com",
+      "Wikipedia"
+    ]
+  },
+  {
+    "type": "News Claim",
+    "text": "mamata died",
+    "result": "Uncertain \u26a0",
+    "confidence": "0%",
+    "sources": [
+      "economictimes.com",
+      "cnn.com",
+      "ptinews.com",
+      "hindustantimes.com",
+      "indiatimes.com",
+      "fox5dc.com",
+      "wikipedia.org",
+      "Wikipedia",
+      "tribuneindia.com",
+      "newsweek.com"
+    ]
+  }
+]
